@@ -1,0 +1,7 @@
+path: C:\Users\lucas\Desktop\MSc\Mod_3\DL_Vision\Final_Proyecto\car_detection
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+  0: car

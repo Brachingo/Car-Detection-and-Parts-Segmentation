@@ -1,0 +1,32 @@
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training outputs
+runs/
+
+# Dataset images and labels (download separately)
+Parts_Segmentation/
+car_detection/images/
+car_detection/labels/
+predict_images/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code internal files
+.claude/
+CLAUDE.md
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
