@@ -1,6 +1,6 @@
 # Car Parts Instance Segmentation
 
-YOLOv8s-seg fine-tuned to detect and segment **23 car part classes** from vehicle images — bumpers, doors, glass panels, lights, hood, mirrors, wheels, and more.
+YOLOv8s-seg fine-tuned to detect and segment **23 car part classes** from vehicle images like bumpers, doors, glass panels, lights, hood, mirrors, wheels, and more.
 
 MSc Deep Learning for Computer Vision · Universidad Politécnica de Madrid · 2026
 
